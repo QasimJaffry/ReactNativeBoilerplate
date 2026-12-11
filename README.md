@@ -1,3 +1,5 @@
+> **Archived.** Built in 2023 as my React Native project template. Kept for reference and no longer maintained. My current work is on [my profile](https://github.com/QasimJaffry).
+
 # React Native Template
 
 This project is a React Native boilerplate that can be used to kickstart a mobile application.
